@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">StudentManager</string>
+    <string name="hint_mssv">Mã số sinh viên</string>
+    <string name="hint_name">Họ tên</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_update">Update</string>
+</resources>
